@@ -1,6 +1,6 @@
 # Data Scehma
 
-![Schema](https://docs.google.com/drawings/d/1N0eapLvd3dnH_kgZEC1XltvriKyuH9nn1QATK5iUgOo)
+![Schema](https://drive.google.com/open?id=0B9pbwVjFNX0yaFdGRHluNENWakU)
 
 ## Relationships
 
