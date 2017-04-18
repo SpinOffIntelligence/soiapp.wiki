@@ -97,6 +97,13 @@ Filters by Nav Listing:
 
 * Organizations
 	- Type / Sub-Type
+	- Products Category
+	- Industry / Sector
+	- Areas of Technology Application
+	- Phase of Development
+	- Business Model
+	- Areas of Expertise
+
 	- Spun-off Organizations
 	- Organizations that Spin Off orgs
 	- Investors
@@ -108,6 +115,7 @@ Filters by Nav Listing:
 	- Patent Holder Orgs 
 
 * People
+	- Areas of Expertise 
 	- Inventors
 	- Founders
 	- Advisors
