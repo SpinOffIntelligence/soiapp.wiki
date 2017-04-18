@@ -27,11 +27,11 @@ To break up Organizations I split them into these main types:
 
 These are mutually exclusive so choosing 1 is fine. Each of these can have a sub-type so we can have Research Institutions types:
 
-• University
-• Non University Research Institution
-• Medical Institution
-• Technical University
-• University of Applied Sciences
+* University
+* Non University Research Institution
+* Medical Institution
+* Technical University
+* University of Applied Sciences
 (Although I am not convinced this is needed, these could also be just types).
 
 These are what Organizations do:
