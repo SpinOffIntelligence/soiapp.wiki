@@ -59,7 +59,7 @@
 * Phone
 * Email
 * Number of employees
-* Annual TurnOver
+* Annual turn over
 * Source Website 1
 * Source Website 2
 * LinkedIn Profile
@@ -84,7 +84,7 @@
 * Areas of Technology Application (picklist)
 * Phase of Development (picklist)
 * Business Model (picklist)
-* Annual TurnOver
+* Annual turn over
 * Website
 * Address
 * City
@@ -152,6 +152,7 @@
 * Phone
 * Email
 * Number of employees
+* Annual turn over
 * Source Website 1
 * Source Website 2
 * LinkedIn Profile
