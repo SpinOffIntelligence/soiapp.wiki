@@ -5,16 +5,22 @@
 ## Relationships
 
 * Media Target
-* Acquired
-* Acquirer
 * Board Member
 * Advisor
 * Funded
 * Investor
-* Co Applicant
 * Applicant
 * Inventor
 * Founders
+
+### Acquire
+* Name
+* Type (picklist)
+* Description
+* Amount
+* Date
+* Source URL
+
 
 ### Partner
 
@@ -177,17 +183,6 @@
 * Publications
 * Relationships
    * Works For (Spin Off, Company, University, Investment Firm)
-
-### Acquisition
-* Name
-* Type (picklist)
-* Description
-* Amount
-* Date
-* Source URL
-* Relationships
-   * Acquired (Company, Spin-Off)
-   * Acquirer (Company, Spin-Off)
 
 ### Investment
 * Name
