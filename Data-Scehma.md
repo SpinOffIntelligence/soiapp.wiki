@@ -33,7 +33,6 @@
 
 * Department
 * Chair
-* Type of Spinoff (picklist)
 * Details of Institutional Involvement
 
 ### Teachers
