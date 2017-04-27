@@ -175,7 +175,7 @@
 * Country
 * Publications
 * Relationships
-   * Works For (Spin Off, Company, University, Investment Firm)
+   * Works For (Spin Off, Company, Research Institution, Investment Firm)
 
 ### Investment
 * Name
@@ -188,9 +188,9 @@
 * Details
 * Source URL
 * Relationships
-   * Investor (Company, Person)
-   * Funded (Company, SpinOff)
-   * Advisor (Person)
+   * Investor (Spin Off, Company, Research Institution, Investment Firm)
+   * Funded (Spin Off, Company, Research Institution)
+   * Adviser (Person)
 
 ### Patent
 * Name
