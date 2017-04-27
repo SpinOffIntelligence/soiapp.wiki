@@ -45,12 +45,11 @@
 
 ## Entities
 
-### University
+### Research Institution
 * Name
 * Year Founded
 * Description
-* Type (picklist)
-* Programs (picklist)
+* Research Institution Type (picklist)
 * Website
 * Address
 * City
@@ -59,17 +58,21 @@
 * Country
 * Phone
 * Email
-* Number of students
+* Number of employees
+* Annual TurnOver
 * Source Website 1
 * Source Website 2
 * LinkedIn Profile
 * Relationships
-   * Teachers (Person)
    * Spun off (SpinOff)
+   * Founded (Person)
+   * Board Member (Person)
+   * Partner (Organization, University, Research Institution)
 
 ### SpinOff
 * Name
 * Status (picklist)
+* Type of Spinoff (picklist)
 * Year Founded
 * Business Activity Details
 * Description
@@ -95,11 +98,12 @@
 * Relationships
    * Founded (Person)
    * Board Member (Person)
-   * Partner (Company, University)
+   * Acquire (Organization, Research Institution, SpinOff)
+   * Partner (Organization, Research Institution, SpinOff)
 
-### Company
+### Organization
 * Name
-* Type (picklist)
+* Organization type(picklist)
 * Status (picklist)
 * Year Founded
 * Business Activity Details
@@ -120,14 +124,16 @@
 * Phone
 * Email
 * Number of employees
+* Annual TurnOver
 * Source Website 1
 * Source Website 2
 * LinkedIn Profile
 * Relationships
    * Founded (Person)
    * Board Member (Person)
-   * Partner (Company, University)
-
+   * Acquire (Organization, Research Institution, SpinOff)
+   * Partner (Organization, Research Institution, SpinOff)
+   * Spun off (SpinOff)
 
 ### People
 * Name
