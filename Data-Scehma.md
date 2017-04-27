@@ -116,7 +116,6 @@
 * Areas of Technology Application (picklist)
 * Phase of Development (picklist)
 * Business Model (picklist)
-* Annual TurnOver
 * Website
 * Address
 * City
@@ -125,7 +124,7 @@
 * Phone
 * Email
 * Number of employees
-* Annual TurnOver
+* Annual turn over
 * Source Website 1
 * Source Website 2
 * LinkedIn Profile
@@ -135,6 +134,30 @@
    * Acquire (Organization, Research Institution, SpinOff)
    * Partner (Organization, Research Institution, SpinOff)
    * Spun off (SpinOff)
+
+### Investment Firm
+* Name
+* Investment firm type(picklist)
+* Status (picklist)
+* Year Founded
+* Business Activity Details
+* Description
+* Logo
+* Industry / Sector (picklist)
+* Website
+* Address
+* City
+* Zip Code
+* Country
+* Phone
+* Email
+* Number of employees
+* Source Website 1
+* Source Website 2
+* LinkedIn Profile
+* Relationships
+   * Founded (Person)
+   * Board Member (Person)
 
 ### People
 * Name
@@ -152,7 +175,7 @@
 * Country
 * Publications
 * Relationships
-   * Works For (Spin Off, Company, University)
+   * Works For (Spin Off, Company, University, Investment Firm)
 
 ### Acquisition
 * Name
