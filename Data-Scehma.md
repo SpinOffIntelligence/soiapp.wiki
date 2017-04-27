@@ -205,8 +205,7 @@
 * Source URL1
 * Source URL2
 * Relationships
-   * Applicant (Company, SpinOff)
-   * Co Applicant (Company, SpinOff)
+   * Applicant (Spin Off, Company, Research Institution)
    * Inventor (Person)
 
 ### Media Mention
@@ -217,4 +216,4 @@
 * Categories
 * Source
 * Relationships
-   * Media Target (SpinOff, Company, University, Person)
+   * Media Target (SpinOff, Organization,Research Institution, Investment Firm, Person, Patent, Investment)
