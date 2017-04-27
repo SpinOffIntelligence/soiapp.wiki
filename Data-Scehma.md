@@ -35,12 +35,6 @@
 * Chair
 * Details of Institutional Involvement
 
-### Teachers
-
-* Start Date
-* End Date
-* Post
-
 ### Worked For
 
 * Start Date
