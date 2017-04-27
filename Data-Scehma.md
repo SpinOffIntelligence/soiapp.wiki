@@ -67,6 +67,7 @@
    * Spun off (SpinOff)
    * Founded (Person)
    * Board Member (Person)
+   * Acquire (Organization, Research Institution, SpinOff)
    * Partner (Organization, University, Research Institution)
 
 ### SpinOff
