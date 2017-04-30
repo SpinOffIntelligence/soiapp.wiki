@@ -50,6 +50,8 @@
 * Year Founded
 * Description
 * Research Institution Type (picklist)
+* Products Category (picklist)
+* Industry / Sector (picklist)
 * Website
 * Address
 * City
@@ -68,7 +70,7 @@
    * Founded (Person)
    * Board Member (Person)
    * Acquire (Organization, Research Institution, SpinOff)
-   * Partner (Organization, University, Research Institution)
+   * Partner (Organization, Research Institution, SpinOff)
 
 ### SpinOff
 * Name
