@@ -146,6 +146,7 @@
 * Description
 * Logo
 * Industry / Sector (picklist)
+* Area of Technology Application (picklist)
 * Website
 * Address
 * City
@@ -183,7 +184,7 @@
 ### Investment
 * Name
 * Description
-* Type (picklist)
+* Investment Type (picklist)
 * Stage (picklist)
 * Round (picklist)
 * Amount
@@ -220,3 +221,18 @@
 * Source
 * Relationships
    * Media Target (SpinOff, Organization,Research Institution, Investment Firm, Person, Patent, Investment)
+
+### Entrepreneurial Resources
+* Name
+* Entrepreneurial Resources Type
+* Area of Assistance
+* Specific Need
+* Phase of Development
+* Industry / Sector
+* Website
+* Address
+* City
+* Zip Code
+* Country
+* Phone
+* Email
