@@ -12,6 +12,7 @@
 * Applicant
 * Inventor
 * Founders
+* Entrepreneurial Resources Provider
 
 ### Acquire
 * Name
