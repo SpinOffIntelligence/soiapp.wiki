@@ -225,6 +225,7 @@
 ### Entrepreneurial Resources
 * Name
 * Entrepreneurial Resources Type
+* Services
 * Area of Assistance
 * Specific Need
 * Phase of Development
@@ -236,3 +237,7 @@
 * Country
 * Phone
 * Email
+* Source
+* Description
+* Relationships
+     * Media Target (SpinOff, Organization,Research Institution, Investment Firm)
