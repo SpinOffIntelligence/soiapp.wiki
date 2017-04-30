@@ -240,4 +240,4 @@
 * Source
 * Description
 * Relationships
-     * Media Target (SpinOff, Organization,Research Institution, Investment Firm)
+     * Provider (SpinOff, Organization,Research Institution, Investment Firm)
